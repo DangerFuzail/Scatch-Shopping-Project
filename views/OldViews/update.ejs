@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update User</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-zinc-900 text-white min-h-screen p-10">
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between border-b border-zinc-800 pb-5 mb-10">
+        <a href="/" class="text-xl font-semibold tracking-tighter text-blue-500">UserApp</a>
+        <div class="flex gap-6 text-sm text-zinc-400">
+            <a class="text-white font-medium" href="/">Update User</a>
+            <a class="hover:text-white transition" href="/read">All Users</a>
+        </div>
+    </nav>
+
+    <!-- Main Form Section -->
+    <div class="max-w-3xl">
+        <h1 class="text-3xl tracking-tighter mb-5">Update User</h1>
+        <form action="/update/<%= user._id %>" method="POST" class="flex flex-wrap gap-3">
+            <input
+                class="px-5 py-2 border-2 border-zinc-800 rounded-lg bg-transparent outline-none focus:border-blue-500 transition"
+                type="text" name="name" placeholder="Name" <%= user.name %> required>
+            <input
+                class="px-5 py-2 border-2 border-zinc-800 rounded-lg bg-transparent outline-none focus:border-blue-500 transition"
+                type="text" name="username" placeholder="Username" <%= user.username %> required>
+            <input
+                class="px-5 py-2 border-2 border-zinc-800 rounded-lg bg-transparent outline-none focus:border-blue-500 transition"
+                type="email" name="email" placeholder="Email" <%= user.email %> required>
+            <button type="submit"
+                class="px-5 py-2 bg-blue-500 hover:bg-blue-600 rounded-lg font-medium transition cursor-pointer">
+                Create User
+            </button>
+        </form>
+    </div>
+</body>
+
+</html>
