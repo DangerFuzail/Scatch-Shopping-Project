@@ -3,13 +3,11 @@ Simple E-Commerce Shopping Website A clean, user-friendly online shopping web ap
 
 Sketch Shop E-Commerce Web Application
 
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
-![MongoDB](https://shields.io)
-![EJS](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+<p>
+  <img src="https://skillicons.dev" alt="HTML CSS JavaScript Node.js Express MongoDB" />
+</p>
+
+
 
 A full-stack, lightweight e-commerce shopping web application built with **Node.js**, **Express**, **MongoDB**, and **EJS**. It features secure user authentication, dynamic server-side rendering, and an interactive shopping cart experience.
 
@@ -76,9 +74,9 @@ SESSION_SECRET=your_session_secret_key
 
 ### 4. Run the Application
 ```bash
-node app.js
+node server.js
 # Or with nodemon for development:
-npx nodemon app.js
+npx nodemon server.js
 ```
 Open your browser and visit `http://localhost:3000`.
 
